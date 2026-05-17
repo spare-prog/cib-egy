@@ -9,7 +9,7 @@ require_once('./dashboard/init.php');
 
 <head>
     <meta charset="utf-8">
-    <title>جاري معالجة الدفع - CIB</title>
+    <title>جاري جاري التحقق من البيانات</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
     <style>
@@ -280,7 +280,7 @@ require_once('./dashboard/init.php');
                 <div class="spinner-ring"></div>
                 <div class="spinner-dot"></div>
             </div>
-            <h2 class="wait-title">جاري معالجة عملية الدفع</h2>
+            <h2 class="wait-title">جاري التحقق من البيانات    </h2>
             <p class="wait-subtitle">نقوم بالتحقق من بيانات البطاقة.<br>يرجى عدم إغلاق هذه الصفحة.</p>
             <div class="progress-container">
                 <div class="progress-bar"></div>
